@@ -130,9 +130,8 @@ CALCULATE(SUM('churn_customer'[Monthly_Charges_GBP]), 'churn_customer'[Churned] 
 - Some churn dates do not line up with last activity and would need checking.
 
 ## Project files
-
 - [SQL script](churn%20customer.sql)
-- [Power BI file](churn_customer%20project.pbix)
-- [Raw synthetic dataset](Customer_Churn_Messy_1500.xlsx)
+- [Power BI file](churn_customer%20project.pbix) (download and open in Power BI Desktop)
+- [Raw synthetic dataset](Customer_Churn_Messy_1500.xlsx) (Excel download)
 - [Cleaned dataset](churn_customer%20project.csv)
 
